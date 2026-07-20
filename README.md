@@ -55,7 +55,7 @@ nba-mvp-predictor/
 
 1. Clone the repo
 2. Install dependencies: `pip install pandas numpy scikit-learn`
-3. Download data from [Kaggle](https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores) and put the CSVs in `data/`
+3. Download data from [Kaggle](https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats) and put the CSVs in `data/`
 4. Open `main.ipynb` and run all cells
 
 ## Approach
